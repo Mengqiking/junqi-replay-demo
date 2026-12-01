@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'none'; img-src 'self' data:; object-src 'none'; base-uri 'none'">
+<title>四国军棋复盘室 · 工兵转线</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"><script type="module" src="app.mjs"></script>
+</head>
+<body><header><div class="bar"><strong>四国军棋复盘室</strong><a href="https://github.com/Mengqiking/junqi-replay-demo">项目说明 ↗</a></div></header>
+<main><div class="intro"><div><p class="kicker">四暗教学棋谱 · 24 手</p><h1>工兵转线</h1><p>从南家看，第 1 手时东家的这枚棋仍有多种可能。前进一手，看看哪条线索确定了它的身份。</p></div><button id="lesson">回到第 1 手</button></div>
+<div class="layout"><section class="panel"><div class="settings"><label>观察座位 <select id="seat"><option value="south">南家</option><option value="east">东家</option><option value="north">北家</option><option value="west">西家</option></select></label><span>教学合成局</span></div>
+<div id="board" aria-label="可点选棋子的棋盘"></div>
+<div class="steps"><button id="prev">上一手</button><label for="step" id="count"></label><button id="next">下一手</button></div><input type="range" id="step" min="0" max="24" step="1" aria-label="回放手数">
+</section><aside><section class="panel"><p class="kicker">当前走子</p><p id="move" aria-live="polite"></p></section>
+<section class="panel"><div class="settings"><h2>棋子线索</h2><span id="piece-owner"></span></div><div id="piece-info"></div></section>
+<details class="panel"><summary>如何读这盘棋</summary><p>棋盘方位固定。切换座位会切换可见的己方布阵；其他棋子的候选身份由开局位置、已经发生的移动和碰子结果决定。</p><p>点棋子查看线索，点线索可以跳回对应手数。沿铁路行棋时，只有工兵可以换线。</p></details></aside></div></main></body></html>
